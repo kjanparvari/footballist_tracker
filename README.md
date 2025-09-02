@@ -10,11 +10,10 @@ Team-aware football player tracking using Segment Anything (SAM) for player init
 
 ### Segmentation And Tracking
 
-<video src="sample_output/output_compressed.mp4" controls width="100%">
-  Your browser does not support the video tag.
-</video>
 
-[View the sample segmentation and tracking video](sample_output/output_compressed.mp4)
+![Segmentation and tracking output](sample_output/output_gif_compressed.gif)
+
+## Setup
 
 ## Setup
 
